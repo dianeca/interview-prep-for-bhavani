@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "question": "Walk me through what's pulling you into tech sales right now.",
+    "tip": "Anchor it in a real moment — a deal, a product, a conversation — not just 'I like people and tech.' Specifics beat adjectives.",
+    "category": "transition-story"
+  },
+  {
+    "id": 2,
+    "question": "What's a skill from your last role that translates directly into closing deals in tech?",
+    "tip": "Pick one and go deep rather than listing five. Show the transferable muscle, not just the label.",
+    "category": "transition-story"
+  },
+  {
+    "id": 3,
+    "question": "What's your single strongest sales skill, and how do you know it's true?",
+    "tip": "Back it with a number — quota attained, deal size, retention rate. Proof beats confidence.",
+    "category": "strengths"
+  },
+  {
+    "id": 4,
+    "question": "Tell me about a time you had to learn a technical product fast enough to sell it credibly.",
+    "tip": "Interviewers want to see you can go deep on product without an engineering background. Show the process, not just the outcome.",
+    "category": "strengths"
+  },
+  {
+    "id": 5,
+    "question": "Describe a time you had to rally a team — even informally — around hitting a target.",
+    "tip": "Leadership in sales often isn't a title. Peer coaching, mentoring a new rep, or driving team energy all count.",
+    "category": "leadership"
+  },
+  {
+    "id": 6,
+    "question": "Tell me about a deal you lost. What actually went wrong?",
+    "tip": "Own the miss specifically — don't blame the prospect or 'bad timing.' Name the one thing you'd do differently.",
+    "category": "failure"
+  },
+  {
+    "id": 7,
+    "question": "What's the most uncomfortable piece of feedback you've gotten on your sales approach, and what did you do with it?",
+    "tip": "This tests coachability, which matters more to sales managers than raw talent. Show you changed a behavior, not just your attitude.",
+    "category": "failure"
+  },
+  {
+    "id": 8,
+    "question": "Why tech sales, and why now instead of five years ago or five years from now?",
+    "tip": "Sharp interviewers want urgency and self-awareness here. Connect it to something concrete happening in your life or the market.",
+    "category": "motivation"
+  },
+  {
+    "id": 9,
+    "question": "What kind of manager and team environment brings out your best sales performance?",
+    "tip": "Be honest and specific — 'high energy' or 'supportive' are too vague. Describe the actual rhythm: deal reviews, coaching cadence, autonomy level.",
+    "category": "culture-fit"
+  },
+  {
+    "id": 10,
+    "question": "How do you handle the ambiguity of a quota-carrying role when there's no clear playbook yet?",
+    "tip": "Early-stage tech sales rewards people who build their own process. Give an example of creating structure where none existed.",
+    "category": "culture-fit"
+  }
+]
